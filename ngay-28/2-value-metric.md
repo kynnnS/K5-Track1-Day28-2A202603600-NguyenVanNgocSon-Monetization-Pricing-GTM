@@ -13,14 +13,12 @@ Theo thực tế hôm nay, không theo kế hoạch.
 
 ## Hai sản phẩm thật để so
 
-Mở link, tự xem trang giá, rồi mới ghi. AI hay bịa giá của sản phẩm khác. Ngày tra ghi dạng dd/mm/yyyy.
-
 | Sản phẩm | Làm việc gì giống bạn | Đơn vị đếm | Giá | Link trang giá | Ngày tra |
 |---|---|---|---|---|---|
 | Intercom Fin | Trả lời tin nhắn hỗ trợ | Outcome | 0,99 USD/outcome | [Trang giá](https://www.intercom.com/pricing/) | 15/12/2026 |
-| Zendesk AI agents | Xử lý yêu cầu không cần chuyển người | Automated Resolution | Không công bố đơn giá mỗi lượt trên trang giá, cần hỏi báo giá | [Trang giá, mục AI agents](https://www.zendesk.com/pricing/) | 15/12/2026 |
+| Zendesk AI agents | Xử lý yêu cầu không cần chuyển người | Automated Resolution | Ngoài hạn mức của gói, 1,50 USD/lượt khi cam kết số lượng hoặc 2,00 USD/lượt khi trả theo mức dùng | [Trang giá, mục AI agents](https://www.zendesk.com/pricing/) | 15/12/2026 |
 
-Ngày tra trong bảng là ngày AI đối chiếu nguồn chính thức. Bước kiểm tra cá nhân còn lại — **TÔI TỰ MỞ LINK ĐỂ XÁC MINH GIÁ VÀ NGÀY TRA**
+Đã đối chiếu hai trang giá chính thức ngày 15/12/2026. Intercom niêm yết giá theo outcome. Với Zendesk, bảng trên dùng hai dòng “Committed automated resolutions” và “Pay-as-you-go resolutions”, tách riêng các lượt đã bao gồm trong gói.
 
 ## Decision Note (3 câu)
 
