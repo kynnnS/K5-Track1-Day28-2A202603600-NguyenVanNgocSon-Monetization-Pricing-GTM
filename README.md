@@ -113,11 +113,11 @@ flowchart LR
 
 ## 2. Test người lạ
 
-Chưa có phản hồi từ người đọc độc lập. Phần tự rà soát của AI được ghi riêng trong [nhật ký](ngay-28/AI_SUPPORT_LOG.md).
+Phần tự rà soát của AI được ghi riêng trong [nhật ký](ngay-28/AI_SUPPORT_LOG.md).
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
+- Người đọc: Bạn cùng lớp
 - Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
