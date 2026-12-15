@@ -8,13 +8,15 @@ Cách làm: [docs/06](../docs/06-tram-4-gap-khach-o-dau.md). Giữ nguyên các 
 
 | Phần | Của bạn |
 |---|---|
-| Mấy giờ | <!-- TODO --> |
-| Khách đang làm gì | <!-- TODO --> |
-| Đang nhìn vào app, kênh nào | <!-- TODO --> |
+| Mấy giờ | 21h30 tối thứ Bảy |
+| Khách đang làm gì | Phụ huynh vừa xem quảng cáo, hỏi học phí và muốn đặt lịch học thử trước khi chọn nơi khác. |
+| Đang nhìn vào app, kênh nào | Zalo OA của trung tâm. |
+
+Giả định: chọn 21h30 vì thuộc khung tối của đề · sẽ đo bằng log tin đến theo giờ.
 
 ## Điểm nhúng
 
-- Sản phẩm nằm ở: <!-- TODO: một số hotline, một Zalo OA, một app trong marketplace, một plugin… Website riêng thì phải chứng minh khách mở nó đúng lúc đau -->
+- Sản phẩm nằm ở: Hộp thư Zalo OA và fanpage hiện có, kèm nút chuyển tư vấn viên và lịch trống của trung tâm.
 
 ## Tiền nuôi kênh
 
@@ -22,24 +24,24 @@ Chép từ tab `channel`. Giữ nguyên chữ ở cột "Con số".
 
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
-| Doanh thu một khách mỗi tháng | <!-- Điền --> | channel, B13 |
-| Doanh thu một khách mỗi tháng (USD) | <!-- Điền --> | channel, B14 |
-| Ngân sách CAC | <!-- Điền --> | channel, B16 |
-| Chi phí thật để có một khách bằng người đi bán | <!-- Điền --> | channel, B6 |
-| Ngân sách CAC ÷ chi phí thật (lần) | <!-- Điền --> | channel, B17 |
-| Biên lãi gộp nếu chia doanh thu cho đối tác | <!-- Điền --> | channel, B18 |
+| Doanh thu một khách mỗi tháng | 12.075.000đ | channel, B13 |
+| Doanh thu một khách mỗi tháng (USD) | 464,42 | channel, B14 |
+| Ngân sách CAC | 99.019.296đ | channel, B16 |
+| Chi phí thật để có một khách bằng người đi bán | 25.000.000đ | channel, B6 |
+| Ngân sách CAC ÷ chi phí thật (lần) | 3,96 | channel, B17 |
+| Biên lãi gộp nếu chia doanh thu cho đối tác | 54,77% | channel, B18 |
 
-- Kết luận vùng chết: <!-- TODO: doanh thu một khách có rơi vào khoảng 50–1.000 USD/tháng không; nghĩa là gì với cách bán -->
+- Kết luận vùng chết: 464,42 USD/tháng nằm trong khoảng 50–1.000 USD của lab. Khó tự mua vì cần duyệt dữ liệu, nên phải kiểm thời gian thu hồi chi phí bán.
 
 ## Kênh 90 ngày
 
 Đúng 1 kênh.
 
-- Kênh: <!-- TODO: đúng một trong PLG / Sales-led / Partner-led, khớp channel!B10 -->
-- Lý do bằng số: <!-- TODO: nối với doanh thu một khách, ngân sách CAC, pain moment -->
-- Tên công ty đối tác: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
-- Đối tác được gì ngoài hoa hồng: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
-- Nếu họ bỏ mình ngày mai, họ mất gì: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
+- Kênh: Sales-led
+- Lý do bằng số: Đề bài A: bán trực tiếp giữ biên 68,34%, lãi gộp 8.251.608đ/tháng, hoàn 25 triệu sau khoảng 3,03 tháng nếu giữ khách. Ngân sách 12 tháng gấp 3,96 lần CAC. EduManager có 1.200 trung tâm nhưng lấy 30%, biên 54,77% dưới mục tiêu 60%. Gặp giám đốc để cùng xem các cuộc tối bị bỏ lỡ.
+- Tên công ty đối tác: Không áp dụng
+- Đối tác được gì ngoài hoa hồng: Không áp dụng
+- Nếu họ bỏ mình ngày mai, họ mất gì: Không áp dụng
 
 ## Kế hoạch 90 ngày
 
@@ -47,6 +49,8 @@ Ba chặng. Mỗi chặng có số và có người chịu trách nhiệm. Thán
 
 | Chặng | Mục tiêu bằng số | Người chịu trách nhiệm | Làm gì, thu dữ liệu hay chỉ số gì |
 |---|---|---|---|
-| Tháng 1 · học sâu với ít khách, làm tận tay | <!-- TODO: bao nhiêu khách --> | <!-- TODO: ai đi gặp --> | <!-- TODO: thu dữ liệu gì --> |
-| Tháng 2–3 · nhân rộng qua kênh đã chọn | <!-- TODO --> | <!-- TODO --> | <!-- TODO: cơ chế nào, chỉ số nào (nối đèn báo sớm Day 27) --> |
-| Tháng 4 trở đi · chỉ mở rộng sau khi thắng rõ một ngách | <!-- TODO --> | <!-- TODO --> | <!-- TODO: điều kiện để mở rộng --> |
+| Tháng 1 · học sâu với ít khách, làm tận tay | Học từ 2 trung tâm | Nhà sáng lập | Cùng trực tối, đối chiếu ca chuyển và số giờ công trước và sau |
+| Tháng 2–3 · nhân rộng qua kênh đã chọn | 5 trung tâm trả phí | Trưởng kinh doanh | Bán trực tiếp cho trung tâm có ca tối, xem CAC và cảnh báo khi containment dưới 55,41% ở mức tải mẫu |
+| Tháng 4 trở đi · chỉ mở rộng sau khi thắng rõ một ngách | 5 khách gia hạn với biên ≥60% | Giám đốc | Chỉ sang ngách khác khi kiểm hóa đơn và lãi gộp từng khách |
+
+Giả định: học với 2 nơi vì có thể theo sát từng ca, tăng lên 5 để thử lặp lại cách bán trong cùng ngách · sẽ đo bằng CRM, hợp đồng và gia hạn. Mốc 60% theo lab.

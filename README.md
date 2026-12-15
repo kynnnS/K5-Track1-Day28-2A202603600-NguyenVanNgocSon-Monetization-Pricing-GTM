@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Văn Ngọc Sơn
+- Mã học viên: 2A202603600
+- Lớp: L3A
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm trả 5.750đ cho mỗi cuộc AI tự giải quyết, không hỏi lại trong 24 giờ.
+- Dòng 2 · Mỗi đơn vị có lãi không: Với 2.100 cuộc hoàn thành, chi phí mỗi cuộc là 1.820,66đ và biên gộp đạt 68,34%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Bán trực tiếp cho giám đốc có ca tối trên Zalo OA, cho đối soát 2.100 cuộc tự xong và 900 ca chuyển người theo Đề bài A.
 
 | Phần | Ở đâu |
 |---|---|
@@ -112,6 +112,8 @@ flowchart LR
 | AI log | [`ngay-28/AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md) |
 
 ## 2. Test người lạ
+
+Chưa có phản hồi từ người đọc độc lập. Phần tự rà soát của AI được ghi riêng trong [nhật ký](ngay-28/AI_SUPPORT_LOG.md).
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
