@@ -118,8 +118,10 @@ Phần tự rà soát của AI được ghi riêng trong [nhật ký](ngay-28/AI
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
 - Người đọc: Bạn cùng lớp
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
+
+Bạn đọc trả lời: (1) bán trợ lý AI tư vấn tuyển sinh cho trung tâm tiếng Anh, giá 5.750đ/hội thoại tự giải quyết; (2) có lãi, lãi gộp 3.929,34đ/cuộc, biên 68,34%; (3) bán trực tiếp cho giám đốc trung tâm vì ngân sách CAC gấp 3,96 lần chi phí chốt khách. Cả ba khớp ONE-PAGER.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Không hỏi lại câu nào (0/3) | Không sửa: bạn đọc tự trả lời đúng cả 3 câu, số khớp ONE-PAGER và file Excel |
